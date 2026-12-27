@@ -1,0 +1,4 @@
+# ~/.codex/config.toml
+[mcp_servers.miniurl]
+url = "https://workers.miniurl.com/mcp"
+auth = "oauth"

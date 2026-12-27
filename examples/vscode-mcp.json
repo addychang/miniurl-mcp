@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "miniurl": {
+      "type": "http",
+      "url": "https://workers.miniurl.com/mcp"
+    }
+  }
+}
